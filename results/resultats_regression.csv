@@ -1,0 +1,6 @@
+modele,rmse,mae,r2,duree_s
+Forêt aléatoire,396.3267,236.5614,0.9598,12.3
+Gradient boosting (GBT),398.0908,243.3857,0.9595,15.0
+Référence : profil horaire,539.4267,326.9937,0.9256,0.0
+Régression linéaire,716.9282,550.5815,0.8685,3.6
+Référence : moyenne globale,1977.8299,1733.3146,-0.0004,0.0

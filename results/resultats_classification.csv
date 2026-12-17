@@ -1,0 +1,5 @@
+modele,accuracy,f1_pondere,duree_s
+Régresseur + seuils,0.9029,0.9031,0.0
+Forêt aléatoire,0.9008,0.9008,6.7
+Régression logistique,0.8203,0.8198,3.5
+Référence : classe majoritaire,0.3471,0.1788,0.0

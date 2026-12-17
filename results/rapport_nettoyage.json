@@ -1,0 +1,13 @@
+{
+  "lignes_brutes": 48204,
+  "jours_feries": 53,
+  "heures_avec_volumes_contradictoires": 0,
+  "lignes_apres_dedoublonnage": 40575,
+  "heures_en_double_retirees": 7629,
+  "temperature_impossible": 10,
+  "pluie_impossible": 1,
+  "neige_impossible": 0,
+  "nuages_hors_plage": 0,
+  "volume_invalide": 0,
+  "lignes_finales": 40564
+}
